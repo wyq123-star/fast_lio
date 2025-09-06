@@ -1,0 +1,46 @@
+[0.160s] Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yutou/ros2_ws/src/node_launch -DCMAKE_INSTALL_PREFIX=/home/yutou/ros2_ws/install/node_launch
+[0.304s] -- The C compiler identification is GNU 11.4.0
+[0.381s] -- The CXX compiler identification is GNU 11.4.0
+[0.387s] -- Detecting C compiler ABI info
+[0.452s] -- Detecting C compiler ABI info - done
+[0.457s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.457s] -- Detecting C compile features
+[0.458s] -- Detecting C compile features - done
+[0.461s] -- Detecting CXX compiler ABI info
+[0.526s] -- Detecting CXX compiler ABI info - done
+[0.531s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.532s] -- Detecting CXX compile features
+[0.532s] -- Detecting CXX compile features - done
+[0.537s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.646s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.712s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.775s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.776s] -- Added test 'lint_cmake' to check CMake code style
+[0.776s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.777s] -- Added test 'xmllint' to check XML markup files
+[0.779s] -- Configuring done
+[0.781s] -- Generating done
+[0.782s] -- Build files have been written to: /home/yutou/ros2_ws/build/node_launch
+[0.785s] Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yutou/ros2_ws/src/node_launch -DCMAKE_INSTALL_PREFIX=/home/yutou/ros2_ws/install/node_launch
+[0.786s] Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yutou/ros2_ws/build/node_launch -- -j20 -l20
+[0.832s] Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yutou/ros2_ws/build/node_launch -- -j20 -l20
+[0.833s] Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yutou/ros2_ws/build/node_launch
+[0.839s] -- Install configuration: ""
+[0.839s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch//launch
+[0.839s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch//launch/run.launch.py
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/ament_index/resource_index/package_run_dependencies/node_launch
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/ament_index/resource_index/parent_prefix_path/node_launch
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/ament_prefix_path.sh
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/ament_prefix_path.dsv
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/path.sh
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/path.dsv
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.bash
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.sh
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.zsh
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.dsv
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/package.dsv
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/ament_index/resource_index/packages/node_launch
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/cmake/node_launchConfig.cmake
+[0.840s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/cmake/node_launchConfig-version.cmake
+[0.841s] -- Installing: /home/yutou/ros2_ws/install/node_launch/share/node_launch/package.xml
+[0.842s] Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yutou/ros2_ws/build/node_launch

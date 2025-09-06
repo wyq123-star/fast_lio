@@ -1,0 +1,3 @@
+[console_scripts]
+sub = node.sub:main
+

@@ -1,0 +1,19 @@
+[0.397s] Invoking command in '/home/yutou/ros2_ws/build/node': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yutou/ros2_ws/build/node/build --no-deps symlink_data --force
+[0.541s] running develop
+[0.608s] running egg_info
+[0.609s] writing node.egg-info/PKG-INFO
+[0.609s] writing dependency_links to node.egg-info/dependency_links.txt
+[0.609s] writing entry points to node.egg-info/entry_points.txt
+[0.609s] writing requirements to node.egg-info/requires.txt
+[0.609s] writing top-level names to node.egg-info/top_level.txt
+[0.610s] reading manifest file 'node.egg-info/SOURCES.txt'
+[0.611s] writing manifest file 'node.egg-info/SOURCES.txt'
+[0.612s] running build_ext
+[0.612s] Creating /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node.egg-link (link to .)
+[0.612s] Installing sub script to /home/yutou/ros2_ws/install/node/lib/node
+[0.612s] 
+[0.612s] Installed /home/yutou/ros2_ws/build/node
+[0.612s] running symlink_data
+[0.612s] symbolically linking /home/yutou/ros2_ws/build/node/resource/node -> /home/yutou/ros2_ws/install/node/share/ament_index/resource_index/packages
+[0.612s] symbolically linking /home/yutou/ros2_ws/build/node/package.xml -> /home/yutou/ros2_ws/install/node/share/node
+[0.632s] Invoked command in '/home/yutou/ros2_ws/build/node' returned '0': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yutou/ros2_ws/build/node/build --no-deps symlink_data --force

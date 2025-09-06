@@ -1,0 +1,16 @@
+/home/yutou/ros2_ws/install/node_launch/share/node_launch//launch/run.launch.py
+/home/yutou/ros2_ws/install/node_launch/share/ament_index/resource_index/package_run_dependencies/node_launch
+/home/yutou/ros2_ws/install/node_launch/share/ament_index/resource_index/parent_prefix_path/node_launch
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/ament_prefix_path.sh
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/ament_prefix_path.dsv
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/path.sh
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/environment/path.dsv
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.bash
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.sh
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.zsh
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/local_setup.dsv
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.dsv
+/home/yutou/ros2_ws/install/node_launch/share/ament_index/resource_index/packages/node_launch
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/cmake/node_launchConfig.cmake
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/cmake/node_launchConfig-version.cmake
+/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.xml

@@ -1,0 +1,372 @@
+[0.072s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.072s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x780d392f8880>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x780d394116f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x780d394116f0>>, mixin_verb=('build',))
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.154s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/yutou/ros2_ws'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'ros'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extensions ['cmake', 'python']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'cmake'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'python'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extensions ['python_setup_py']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag) by extension 'python_setup_py'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'ros'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extensions ['cmake', 'python']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'cmake'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'python'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extensions ['python_setup_py']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(bag/converted_bag) by extension 'python_setup_py'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'ros'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extensions ['cmake', 'python']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'cmake'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'python'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extensions ['python_setup_py']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages) by extension 'python_setup_py'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extension 'ros'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extensions ['cmake', 'python']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extension 'cmake'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(packages/Livox-SDK2) by extension 'python'
+[0.170s] DEBUG:colcon.colcon_core.package_identification:Package 'packages/Livox-SDK2' with type 'cmake' and name 'livox_sdk2'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'ros'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extensions ['cmake', 'python']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'cmake'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'python'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extensions ['python_setup_py']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox) by extension 'python_setup_py'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/build) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/build) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/build) ignored
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/install) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/install) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/install) ignored
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/log) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/log) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/log) ignored
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'ros'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extensions ['cmake', 'python']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'cmake'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'python'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extensions ['python_setup_py']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src) by extension 'python_setup_py'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extensions ['colcon_pkg']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extension 'colcon_pkg'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(packages/ws_livox/src/livox_ros_driver2) by extension 'ros'
+[0.174s] DEBUG:colcon.colcon_core.package_identification:Package 'packages/ws_livox/src/livox_ros_driver2' with type 'ros.ament_cmake' and name 'livox_ros_driver2'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/FAST_LIO) by extension 'ros'
+[0.175s] DEBUG:colcon.colcon_core.package_identification:Package 'src/FAST_LIO' with type 'ros.ament_cmake' and name 'fast_lio'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node) by extension 'ros'
+[0.176s] DEBUG:colcon.colcon_core.package_identification:Package 'src/node' with type 'ros.ament_python' and name 'node'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/node_launch) by extension 'ros'
+[0.176s] DEBUG:colcon.colcon_core.package_identification:Package 'src/node_launch' with type 'ros.ament_cmake' and name 'node_launch'
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'livox_ros_driver2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yutou/ros2_ws/build/livox_ros_driver2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yutou/ros2_ws/install/livox_ros_driver2', 'merge_install': False, 'path': '/home/yutou/ros2_ws/packages/ws_livox/src/livox_ros_driver2', 'symlink_install': False, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'livox_sdk2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yutou/ros2_ws/build/livox_sdk2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yutou/ros2_ws/install/livox_sdk2', 'merge_install': False, 'path': '/home/yutou/ros2_ws/packages/Livox-SDK2', 'symlink_install': False, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'cmake_clean_first' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'cmake_force_configure' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'ament_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.191s] DEBUG:colcon.colcon_core.verb:Building package 'node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yutou/ros2_ws/build/node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yutou/ros2_ws/install/node', 'merge_install': False, 'path': '/home/yutou/ros2_ws/src/node', 'symlink_install': False, 'test_result_base': None}
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'cmake_target' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'cmake_clean_cache' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'cmake_clean_first' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'cmake_force_configure' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'ament_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'catkin_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'node_launch' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.191s] DEBUG:colcon.colcon_core.verb:Building package 'node_launch' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yutou/ros2_ws/build/node_launch', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yutou/ros2_ws/install/node_launch', 'merge_install': False, 'path': '/home/yutou/ros2_ws/src/node_launch', 'symlink_install': False, 'test_result_base': None}
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_target' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_clean_cache' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_clean_first' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'cmake_force_configure' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'ament_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'catkin_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'fast_lio' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.191s] DEBUG:colcon.colcon_core.verb:Building package 'fast_lio' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yutou/ros2_ws/build/fast_lio', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yutou/ros2_ws/install/fast_lio', 'merge_install': False, 'path': '/home/yutou/ros2_ws/src/FAST_LIO', 'symlink_install': False, 'test_result_base': None}
+[0.191s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.192s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.192s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yutou/ros2_ws/packages/ws_livox/src/livox_ros_driver2' with build type 'ament_cmake'
+[0.193s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yutou/ros2_ws/packages/ws_livox/src/livox_ros_driver2'
+[0.194s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.194s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.194s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.197s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yutou/ros2_ws/packages/Livox-SDK2'
+[0.197s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.197s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.199s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/yutou/ros2_ws/src/node' with build type 'ament_python'
+[0.200s] Level 1:colcon.colcon_core.shell:create_environment_hook('node', 'ament_prefix_path')
+[0.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node/share/node/hook/ament_prefix_path.ps1'
+[0.200s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yutou/ros2_ws/install/node/share/node/hook/ament_prefix_path.dsv'
+[0.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node/share/node/hook/ament_prefix_path.sh'
+[0.201s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.201s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.204s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yutou/ros2_ws/src/node_launch' with build type 'ament_cmake'
+[0.204s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yutou/ros2_ws/src/node_launch'
+[0.204s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.204s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yutou/ros2_ws/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yutou/ros2_ws/install/node:/opt/ros/humble /usr/bin/cmake /home/yutou/ros2_ws/packages/ws_livox/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/home/yutou/ros2_ws/install/livox_ros_driver2
+[0.215s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yutou/ros2_ws/build/livox_sdk2': /usr/bin/cmake --build /home/yutou/ros2_ws/build/livox_sdk2 -- -j20 -l20
+[0.359s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/yutou/ros2_ws/src/node'
+[0.359s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.359s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yutou/ros2_ws/install/node:/opt/ros/humble /usr/bin/cmake --build /home/yutou/ros2_ws/build/node_launch -- -j20 -l20
+[0.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yutou/ros2_ws/build/livox_sdk2' returned '0': /usr/bin/cmake --build /home/yutou/ros2_ws/build/livox_sdk2 -- -j20 -l20
+[0.375s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yutou/ros2_ws/build/livox_sdk2': /usr/bin/cmake --install /home/yutou/ros2_ws/build/livox_sdk2
+[0.382s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_sdk2)
+[0.383s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yutou/ros2_ws/build/livox_sdk2' returned '0': /usr/bin/cmake --install /home/yutou/ros2_ws/build/livox_sdk2
+[0.385s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_sdk2' for CMake module files
+[0.385s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_sdk2' for CMake config files
+[0.386s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_sdk2/lib'
+[0.386s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_sdk2', 'ld_library_path_lib')
+[0.386s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/hook/ld_library_path_lib.ps1'
+[0.387s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/hook/ld_library_path_lib.dsv'
+[0.387s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/hook/ld_library_path_lib.sh'
+[0.387s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_sdk2/bin'
+[0.387s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_sdk2/lib/pkgconfig/livox_sdk2.pc'
+[0.387s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_sdk2/lib/python3.10/site-packages'
+[0.387s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_sdk2/bin'
+[0.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/package.ps1'
+[0.395s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/package.dsv'
+[0.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/package.sh'
+[0.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/package.bash'
+[0.397s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_sdk2/share/livox_sdk2/package.zsh'
+[0.397s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yutou/ros2_ws/install/livox_sdk2/share/colcon-core/packages/livox_sdk2)
+[0.398s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yutou/ros2_ws/install/node:/opt/ros/humble /usr/bin/cmake --build /home/yutou/ros2_ws/build/node_launch -- -j20 -l20
+[0.399s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yutou/ros2_ws/install/node:/opt/ros/humble /usr/bin/cmake --install /home/yutou/ros2_ws/build/node_launch
+[0.408s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(node_launch)
+[0.409s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch' for CMake module files
+[0.410s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yutou/ros2_ws/install/node:/opt/ros/humble /usr/bin/cmake --install /home/yutou/ros2_ws/build/node_launch
+[0.410s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch' for CMake config files
+[0.410s] Level 1:colcon.colcon_core.shell:create_environment_hook('node_launch', 'cmake_prefix_path')
+[0.411s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node_launch/share/node_launch/hook/cmake_prefix_path.ps1'
+[0.411s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yutou/ros2_ws/install/node_launch/share/node_launch/hook/cmake_prefix_path.dsv'
+[0.412s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node_launch/share/node_launch/hook/cmake_prefix_path.sh'
+[0.412s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/bin'
+[0.412s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/lib/pkgconfig/node_launch.pc'
+[0.413s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/lib/python3.10/site-packages'
+[0.413s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/bin'
+[0.413s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.ps1'
+[0.413s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.dsv'
+[0.414s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.sh'
+[0.414s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.bash'
+[0.414s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.zsh'
+[0.414s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yutou/ros2_ws/install/node_launch/share/colcon-core/packages/node_launch)
+[0.415s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(node_launch)
+[0.415s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch' for CMake module files
+[0.415s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch' for CMake config files
+[0.415s] Level 1:colcon.colcon_core.shell:create_environment_hook('node_launch', 'cmake_prefix_path')
+[0.415s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node_launch/share/node_launch/hook/cmake_prefix_path.ps1'
+[0.416s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yutou/ros2_ws/install/node_launch/share/node_launch/hook/cmake_prefix_path.dsv'
+[0.416s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node_launch/share/node_launch/hook/cmake_prefix_path.sh'
+[0.416s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/bin'
+[0.416s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/lib/pkgconfig/node_launch.pc'
+[0.416s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/lib/python3.10/site-packages'
+[0.417s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node_launch/bin'
+[0.417s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.ps1'
+[0.417s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.dsv'
+[0.417s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.sh'
+[0.418s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.bash'
+[0.418s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node_launch/share/node_launch/package.zsh'
+[0.418s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yutou/ros2_ws/install/node_launch/share/colcon-core/packages/node_launch)
+[0.566s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yutou/ros2_ws/src/node': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node build --build-base /home/yutou/ros2_ws/build/node/build install --record /home/yutou/ros2_ws/build/node/install.log --single-version-externally-managed install_data
+[0.746s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node' for CMake module files
+[0.746s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yutou/ros2_ws/src/node' returned '0': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node build --build-base /home/yutou/ros2_ws/build/node/build install --record /home/yutou/ros2_ws/build/node/install.log --single-version-externally-managed install_data
+[0.747s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node' for CMake config files
+[0.747s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node/lib'
+[0.747s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node/bin'
+[0.748s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node/lib/pkgconfig/node.pc'
+[0.748s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages'
+[0.748s] Level 1:colcon.colcon_core.shell:create_environment_hook('node', 'pythonpath')
+[0.748s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node/share/node/hook/pythonpath.ps1'
+[0.749s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yutou/ros2_ws/install/node/share/node/hook/pythonpath.dsv'
+[0.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yutou/ros2_ws/install/node/share/node/hook/pythonpath.sh'
+[0.749s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/node/bin'
+[0.749s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(node)
+[0.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node/share/node/package.ps1'
+[0.750s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yutou/ros2_ws/install/node/share/node/package.dsv'
+[0.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node/share/node/package.sh'
+[0.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node/share/node/package.bash'
+[0.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/node/share/node/package.zsh'
+[0.751s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yutou/ros2_ws/install/node/share/colcon-core/packages/node)
+[2.137s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yutou/ros2_ws/build/livox_ros_driver2' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yutou/ros2_ws/install/node:/opt/ros/humble /usr/bin/cmake /home/yutou/ros2_ws/packages/ws_livox/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/home/yutou/ros2_ws/install/livox_ros_driver2
+[2.148s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_ros_driver2)
+[2.149s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_ros_driver2' for CMake module files
+[2.149s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_ros_driver2' for CMake config files
+[2.149s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_ros_driver2/bin'
+[2.149s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_ros_driver2/lib/pkgconfig/livox_ros_driver2.pc'
+[2.150s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_ros_driver2/lib/python3.10/site-packages'
+[2.150s] Level 1:colcon.colcon_core.environment:checking '/home/yutou/ros2_ws/install/livox_ros_driver2/bin'
+[2.150s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.ps1'
+[2.151s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yutou/ros2_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv'
+[2.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.sh'
+[2.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.bash'
+[2.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/yutou/ros2_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.zsh'
+[2.152s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yutou/ros2_ws/install/livox_ros_driver2/share/colcon-core/packages/livox_ros_driver2)
+[2.163s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.163s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.163s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[2.163s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.174s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[2.174s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.174s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.174s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.178s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[2.178s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.179s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yutou/ros2_ws/install/local_setup.ps1'
+[2.181s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yutou/ros2_ws/install/_local_setup_util_ps1.py'
+[2.182s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yutou/ros2_ws/install/setup.ps1'
+[2.183s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yutou/ros2_ws/install/local_setup.sh'
+[2.183s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yutou/ros2_ws/install/_local_setup_util_sh.py'
+[2.184s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yutou/ros2_ws/install/setup.sh'
+[2.184s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yutou/ros2_ws/install/local_setup.bash'
+[2.185s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yutou/ros2_ws/install/setup.bash'
+[2.185s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yutou/ros2_ws/install/local_setup.zsh'
+[2.186s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yutou/ros2_ws/install/setup.zsh'

@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing node.egg-info/PKG-INFO
+writing dependency_links to node.egg-info/dependency_links.txt
+writing entry points to node.egg-info/entry_points.txt
+writing requirements to node.egg-info/requires.txt
+writing top-level names to node.egg-info/top_level.txt
+reading manifest file 'node.egg-info/SOURCES.txt'
+writing manifest file 'node.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node.egg-link (link to .)
+Installing sub script to /home/yutou/ros2_ws/install/node/lib/node
+
+Installed /home/yutou/ros2_ws/build/node
+running symlink_data
+symbolically linking /home/yutou/ros2_ws/build/node/resource/node -> /home/yutou/ros2_ws/install/node/share/ament_index/resource_index/packages
+symbolically linking /home/yutou/ros2_ws/build/node/package.xml -> /home/yutou/ros2_ws/install/node/share/node

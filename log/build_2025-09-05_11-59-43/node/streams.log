@@ -1,0 +1,24 @@
+[0.349s] Invoking command in '/home/yutou/ros2_ws/src/node': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node build --build-base /home/yutou/ros2_ws/build/node/build install --record /home/yutou/ros2_ws/build/node/install.log --single-version-externally-managed install_data
+[0.481s] running egg_info
+[0.481s] writing ../../build/node/node.egg-info/PKG-INFO
+[0.481s] writing dependency_links to ../../build/node/node.egg-info/dependency_links.txt
+[0.481s] writing entry points to ../../build/node/node.egg-info/entry_points.txt
+[0.481s] writing requirements to ../../build/node/node.egg-info/requires.txt
+[0.481s] writing top-level names to ../../build/node/node.egg-info/top_level.txt
+[0.482s] reading manifest file '../../build/node/node.egg-info/SOURCES.txt'
+[0.483s] writing manifest file '../../build/node/node.egg-info/SOURCES.txt'
+[0.483s] running build
+[0.483s] running build_py
+[0.483s] copying node/sub.py -> /home/yutou/ros2_ws/build/node/build/lib/node
+[0.483s] running install
+[0.483s] running install_lib
+[0.484s] copying /home/yutou/ros2_ws/build/node/build/lib/node/sub.py -> /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node
+[0.484s] byte-compiling /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node/sub.py to sub.cpython-310.pyc
+[0.485s] running install_data
+[0.485s] running install_egg_info
+[0.486s] removing '/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node-0.0.0-py3.10.egg-info' (and everything under it)
+[0.486s] Copying ../../build/node/node.egg-info to /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node-0.0.0-py3.10.egg-info
+[0.486s] running install_scripts
+[0.501s] Installing sub script to /home/yutou/ros2_ws/install/node/lib/node
+[0.501s] writing list of installed files to '/home/yutou/ros2_ws/build/node/install.log'
+[0.519s] Invoked command in '/home/yutou/ros2_ws/src/node' returned '0': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node build --build-base /home/yutou/ros2_ws/build/node/build install --record /home/yutou/ros2_ws/build/node/install.log --single-version-externally-managed install_data

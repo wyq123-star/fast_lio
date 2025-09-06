@@ -1,0 +1,32 @@
+[0.352s] Invoking command in '/home/yutou/ros2_ws/build/node': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/yutou/ros2_ws/build/node/build
+[0.494s] running develop
+[0.563s] Removing /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node.egg-link (link to .)
+[0.581s] Invoked command in '/home/yutou/ros2_ws/build/node' returned '0': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/yutou/ros2_ws/build/node/build
+[0.582s] Invoking command in '/home/yutou/ros2_ws/src/node': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node build --build-base /home/yutou/ros2_ws/build/node/build install --record /home/yutou/ros2_ws/build/node/install.log --single-version-externally-managed install_data --force
+[0.714s] running egg_info
+[0.714s] writing ../../build/node/node.egg-info/PKG-INFO
+[0.715s] writing dependency_links to ../../build/node/node.egg-info/dependency_links.txt
+[0.715s] writing entry points to ../../build/node/node.egg-info/entry_points.txt
+[0.715s] writing requirements to ../../build/node/node.egg-info/requires.txt
+[0.715s] writing top-level names to ../../build/node/node.egg-info/top_level.txt
+[0.716s] reading manifest file '../../build/node/node.egg-info/SOURCES.txt'
+[0.716s] writing manifest file '../../build/node/node.egg-info/SOURCES.txt'
+[0.716s] running build
+[0.716s] running build_py
+[0.716s] copying node/sub.py -> /home/yutou/ros2_ws/build/node/build/lib/node
+[0.717s] copying node/__init__.py -> /home/yutou/ros2_ws/build/node/build/lib/node
+[0.717s] running install
+[0.717s] running install_lib
+[0.717s] copying /home/yutou/ros2_ws/build/node/build/lib/node/sub.py -> /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node
+[0.718s] copying /home/yutou/ros2_ws/build/node/build/lib/node/__init__.py -> /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node
+[0.718s] byte-compiling /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node/sub.py to sub.cpython-310.pyc
+[0.718s] byte-compiling /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node/__init__.py to __init__.cpython-310.pyc
+[0.718s] running install_data
+[0.718s] copying resource/node -> /home/yutou/ros2_ws/install/node/share/ament_index/resource_index/packages
+[0.718s] copying package.xml -> /home/yutou/ros2_ws/install/node/share/node
+[0.718s] running install_egg_info
+[0.720s] Copying ../../build/node/node.egg-info to /home/yutou/ros2_ws/install/node/lib/python3.10/site-packages/node-0.0.0-py3.10.egg-info
+[0.720s] running install_scripts
+[0.736s] Installing sub script to /home/yutou/ros2_ws/install/node/lib/node
+[0.736s] writing list of installed files to '/home/yutou/ros2_ws/build/node/install.log'
+[0.751s] Invoked command in '/home/yutou/ros2_ws/src/node' returned '0': PYTHONPATH=/home/yutou/ros2_ws/build/node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yutou/ros2_ws/install/node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node build --build-base /home/yutou/ros2_ws/build/node/build install --record /home/yutou/ros2_ws/build/node/install.log --single-version-externally-managed install_data --force

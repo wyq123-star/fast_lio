@@ -1,0 +1,1 @@
+/home/yutou/ros2_ws/src/node_launch/launch/run.launch.py

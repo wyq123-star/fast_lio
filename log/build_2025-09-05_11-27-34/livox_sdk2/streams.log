@@ -1,0 +1,18 @@
+[0.014s] Invoking command in '/home/yutou/ros2_ws/build/livox_sdk2': /usr/bin/cmake --build /home/yutou/ros2_ws/build/livox_sdk2 -- -j20 -l20
+[0.161s] [ 54%] Built target livox_lidar_sdk_static
+[0.161s] [ 84%] Built target livox_lidar_sdk_shared
+[0.161s] [ 86%] Built target lidar_cmd_observer
+[0.161s] [ 89%] Built target debug_point_cloud
+[0.161s] [ 91%] Built target multi_lidars_upgrade
+[0.162s] [ 93%] Built target logger
+[0.163s] [ 97%] Built target livox_lidar_rmc_time_sync
+[0.163s] [100%] Built target livox_lidar_quick_start
+[0.164s] Invoked command in '/home/yutou/ros2_ws/build/livox_sdk2' returned '0': /usr/bin/cmake --build /home/yutou/ros2_ws/build/livox_sdk2 -- -j20 -l20
+[0.172s] Invoking command in '/home/yutou/ros2_ws/build/livox_sdk2': /usr/bin/cmake --install /home/yutou/ros2_ws/build/livox_sdk2
+[0.178s] -- Install configuration: ""
+[0.178s] -- Up-to-date: /home/yutou/ros2_ws/install/livox_sdk2/lib/liblivox_lidar_sdk_static.a
+[0.179s] -- Up-to-date: /home/yutou/ros2_ws/install/livox_sdk2/include/livox_lidar_def.h
+[0.179s] -- Up-to-date: /home/yutou/ros2_ws/install/livox_sdk2/include/livox_lidar_api.h
+[0.179s] -- Up-to-date: /home/yutou/ros2_ws/install/livox_sdk2/include/livox_lidar_cfg.h
+[0.179s] -- Up-to-date: /home/yutou/ros2_ws/install/livox_sdk2/lib/liblivox_lidar_sdk_shared.so
+[0.181s] Invoked command in '/home/yutou/ros2_ws/build/livox_sdk2' returned '0': /usr/bin/cmake --install /home/yutou/ros2_ws/build/livox_sdk2

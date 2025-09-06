@@ -1,0 +1,6 @@
+Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yutou/ros2_ws/src/node_launch -DCMAKE_INSTALL_PREFIX=/home/yutou/ros2_ws/install/node_launch
+Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yutou/ros2_ws/src/node_launch -DCMAKE_INSTALL_PREFIX=/home/yutou/ros2_ws/install/node_launch
+Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yutou/ros2_ws/build/node_launch -- -j20 -l20
+Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yutou/ros2_ws/build/node_launch -- -j20 -l20
+Invoking command in '/home/yutou/ros2_ws/build/node_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yutou/ros2_ws/build/node_launch
+Invoked command in '/home/yutou/ros2_ws/build/node_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yutou/ros2_ws/build/node_launch

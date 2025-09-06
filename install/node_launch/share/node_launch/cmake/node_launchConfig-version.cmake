@@ -1,0 +1,1 @@
+/home/yutou/ros2_ws/build/node_launch/ament_cmake_core/node_launchConfig-version.cmake
